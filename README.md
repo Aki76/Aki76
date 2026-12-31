@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I’m Sakil Ahammed
 
-<!--
-**Aki76/Aki76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student interested in software quality assurance and full-stack development. I’m preparing for placements by working on practical projects and learning how to test, document, and deploy them.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **BugTrack** — A defect-tracking and test management application using React, Node.js, Express, and MongoDB. [Live application](https://bugtrack-student-updated.onrender.com/) (free hosting may take a minute to wake up).
+- **AI Resume Builder & Career Guidance** — A student project focused on resume creation and career guidance.
+
+## Currently learning
+
+- Software testing: test cases, bug reports, regression testing, and API testing
+- Web development: JavaScript, React, Node.js, Express, and MongoDB
+- Version control and deployment: Git, GitHub, Render, and Vercel
+
+I am building my portfolio step by step and looking forward to applying these skills in software development and QA roles.
